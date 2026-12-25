@@ -1,21 +1,21 @@
 {
   "provenance": {
-    "collected_at_utc": "2026-12-24T08:51:51.812Z",
+    "collected_at_utc": "2026-12-25T09:00:08.683Z",
     "collector_version": "1.2.0",
     "access_mode": "UNAUTHENTICATED_PUBLIC_REST",
     "primary_source": "https://api.github.com/users/sahasanchayan44-tech",
     "rate_limit_snapshot": {
       "limit": 60,
-      "remaining": 34,
-      "reset_utc": "2026-12-24T09:09:16.000Z",
-      "used": 26
+      "remaining": 36,
+      "reset_utc": "2026-12-25T09:37:47.000Z",
+      "used": 24
     }
   },
   "user": {
     "login": "sahasanchayan44-tech",
     "id": 268472249,
     "created_at": "2026-03-16T00:20:48Z",
-    "updated_at": "2026-12-11T11:07:52Z",
+    "updated_at": "2026-12-24T14:37:43Z",
     "public_repos": 10,
     "followers": 3,
     "following": 6,
@@ -25,7 +25,7 @@
   "telemetry": {
     "total_stars": 1,
     "total_forks": 2,
-    "account_age_days": 283,
+    "account_age_days": 284,
     "primary_ecosystems": [
       "JavaScript",
       "TypeScript",
@@ -37,8 +37,8 @@
   },
   "repositories": [
     {
-      "name": "sahasanchayan44-tech",
-      "project_id": "PRJ-sahasanchayan44-tech",
+      "name": "BLUEPRINT",
+      "project_id": "PRJ-BLUEPRINT",
       "category": "General",
       "primary_language": "JavaScript",
       "languages": {
@@ -48,9 +48,9 @@
       "forks": 0,
       "default_branch": "main",
       "created_at": "2026-11-08T04:57:48Z",
-      "updated_at": "2026-11-27T09:06:25Z",
-      "pushed_at": "2026-12-23T08:49:10Z",
-      "repo_url": "https://github.com/sahasanchayan44-tech/sahasanchayan44-tech",
+      "updated_at": "2026-12-25T08:31:07Z",
+      "pushed_at": "2026-12-24T08:53:11Z",
+      "repo_url": "https://github.com/sahasanchayan44-tech/BLUEPRINT",
       "api_description": "Engineering portfolio, interactive technical dossier, and project archive.  ",
       "architectural_description": "Public engineering repository registered under GitHub user namespace.",
       "architecture": "Standard Repository",
@@ -462,44 +462,44 @@
   ],
   "recent_repository_commits": [
     {
-      "repository": "sahasanchayan44-tech/sahasanchayan44-tech",
+      "repository": "sahasanchayan44-tech/BLUEPRINT",
+      "commit_sha": "ff72e25",
+      "commit_url": "https://github.com/sahasanchayan44-tech/BLUEPRINT/commit/ff72e25a2ec6abeeeea23d4e24ad878b4c6d104f",
+      "author_login": "blueprint-telemetry-bot[bot]",
+      "message": "chore(telemetry): daily GitHub data synchronization (#48)",
+      "committed_at": "2026-12-24T08:53:09Z"
+    },
+    {
+      "repository": "sahasanchayan44-tech/BLUEPRINT",
       "commit_sha": "2037cfe",
-      "commit_url": "https://github.com/sahasanchayan44-tech/sahasanchayan44-tech/commit/2037cfe9cef5788a5fb5032634c5119799781997",
+      "commit_url": "https://github.com/sahasanchayan44-tech/BLUEPRINT/commit/2037cfe9cef5788a5fb5032634c5119799781997",
       "author_login": "blueprint-telemetry-bot[bot]",
       "message": "chore(telemetry): daily GitHub data synchronization (#47)",
       "committed_at": "2026-12-23T08:49:08Z"
     },
     {
-      "repository": "sahasanchayan44-tech/sahasanchayan44-tech",
+      "repository": "sahasanchayan44-tech/BLUEPRINT",
       "commit_sha": "598c793",
-      "commit_url": "https://github.com/sahasanchayan44-tech/sahasanchayan44-tech/commit/598c793b2f394038bf63dcb868d19592e749461c",
+      "commit_url": "https://github.com/sahasanchayan44-tech/BLUEPRINT/commit/598c793b2f394038bf63dcb868d19592e749461c",
       "author_login": "blueprint-telemetry-bot[bot]",
       "message": "chore(telemetry): daily GitHub data synchronization (#46)",
       "committed_at": "2026-12-22T08:55:32Z"
     },
     {
-      "repository": "sahasanchayan44-tech/sahasanchayan44-tech",
+      "repository": "sahasanchayan44-tech/BLUEPRINT",
       "commit_sha": "af8b756",
-      "commit_url": "https://github.com/sahasanchayan44-tech/sahasanchayan44-tech/commit/af8b75641f494bc2e29660ee2e9e644b9f06c4bc",
+      "commit_url": "https://github.com/sahasanchayan44-tech/BLUEPRINT/commit/af8b75641f494bc2e29660ee2e9e644b9f06c4bc",
       "author_login": "blueprint-telemetry-bot[bot]",
       "message": "chore(telemetry): daily GitHub data synchronization (#45)",
       "committed_at": "2026-12-21T08:56:08Z"
     },
     {
-      "repository": "sahasanchayan44-tech/sahasanchayan44-tech",
+      "repository": "sahasanchayan44-tech/BLUEPRINT",
       "commit_sha": "7e1a07b",
-      "commit_url": "https://github.com/sahasanchayan44-tech/sahasanchayan44-tech/commit/7e1a07bbc3460ed9adc9226ff45541683e388734",
+      "commit_url": "https://github.com/sahasanchayan44-tech/BLUEPRINT/commit/7e1a07bbc3460ed9adc9226ff45541683e388734",
       "author_login": "blueprint-telemetry-bot[bot]",
       "message": "chore(telemetry): daily GitHub data synchronization (#43)",
       "committed_at": "2026-12-20T08:12:17Z"
-    },
-    {
-      "repository": "sahasanchayan44-tech/sahasanchayan44-tech",
-      "commit_sha": "ebbc599",
-      "commit_url": "https://github.com/sahasanchayan44-tech/sahasanchayan44-tech/commit/ebbc599fbfeae64cd551d2aecb35ba5e16535d47",
-      "author_login": "blueprint-telemetry-bot[bot]",
-      "message": "chore(telemetry): daily GitHub data synchronization (#42)",
-      "committed_at": "2026-12-19T07:56:14Z"
     },
     {
       "repository": "sahasanchayan44-tech/portfolio",
